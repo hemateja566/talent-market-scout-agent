@@ -1,0 +1,38 @@
+{
+  "run_id": "sample-ambiguous-001",
+  "status": "done",
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "experience": "",
+    "work_mode": "",
+    "currency": "USD",
+    "target_count": 50
+  },
+  "flow": "ambiguous",
+  "steps": [
+    { "node": "intake", "action": "Accepted hiring request: Engineer, Texas" },
+    { "node": "clarification", "action": "Request ambiguous ('Engineer' is vague, 'Texas' is a state); interrupt() - asked 3 questions" },
+    { "node": "human_in_the_loop_pause", "action": "Graph paused awaiting recruiter answers" },
+    { "node": "clarification (resume)", "action": "Resume with Command(resume=answers): Software Engineer, Austin, 3-5 years" },
+    { "node": "search_planner", "action": "Drafted search plan: title variants [Software Engineer], location Austin" },
+    { "node": "human_approval", "action": "Auto-approved search plan" },
+    { "node": "job_fetcher", "action": "Fetched 35 postings via Adzuna API" },
+    { "node": "deduplication", "action": "Removed 4 duplicates; 31 unique postings" },
+    { "node": "result_evaluator", "action": "31 postings >= threshold; enough to proceed" },
+    { "node": "market_analyzer", "action": "Computed demand, compensation (median USD 115,000), skills" },
+    { "node": "report_generator", "action": "Generated Pydantic-validated brief (JSON + Markdown)" }
+  ],
+  "questions_asked": [
+    "Could you clarify the specific role you want to hire for?",
+    "Could you specify the city or area within that location?",
+    "What experience level are you targeting?"
+  ],
+  "answers_given": {
+    "q0": "Software Engineer",
+    "q1": "Austin",
+    "q2": "3-5 years"
+  },
+  "human_in_the_loop": true,
+  "note": "Ambiguous request triggered the clarifying pause; resumed with answers on the same thread_id via checkpointer."
+}

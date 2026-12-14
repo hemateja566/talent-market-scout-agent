@@ -1,0 +1,27 @@
+{
+  "run_id": "sample-clear-001",
+  "status": "done",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "experience": "2-4 years",
+    "work_mode": "hybrid",
+    "currency": "INR",
+    "target_count": 50
+  },
+  "flow": "clear",
+  "steps": [
+    { "node": "intake", "action": "Accepted hiring request: Data Analyst, Bangalore" },
+    { "node": "clarification", "action": "Request clear - role and location specific; skipped pause" },
+    { "node": "search_planner", "action": "Drafted search plan: title variants [Data Analyst], location Bangalore, last 30 days" },
+    { "node": "human_approval", "action": "Auto-approved search plan" },
+    { "node": "job_fetcher", "action": "Fetched 48 postings via Adzuna API" },
+    { "node": "deduplication", "action": "Removed 6 duplicates; 42 unique postings" },
+    { "node": "result_evaluator", "action": "42 postings >= threshold; enough to proceed" },
+    { "node": "market_analyzer", "action": "Computed demand, compensation (median INR 850,000), skills" },
+    { "node": "report_generator", "action": "Generated Pydantic-validated brief (JSON + Markdown)" }
+  ],
+  "questions_asked": [],
+  "human_in_the_loop": false,
+  "note": "Clear request proceeded without interruption."
+}

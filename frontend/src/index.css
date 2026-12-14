@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --joveo-500: 14 165 233;
+  }
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}

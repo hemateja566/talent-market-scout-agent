@@ -1,0 +1,83 @@
+{
+  "run_id": "sample-ambiguous-001",
+  "status": "done",
+  "created_at": "2024-01-15T11:00:00Z",
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "experience": "",
+    "work_mode": "",
+    "currency": "USD",
+    "target_count": 50
+  },
+  "questions": [
+    "Could you clarify the specific role you want to hire for?",
+    "Could you specify the city or area within that location?",
+    "What experience level are you targeting?"
+  ],
+  "answers": {
+    "q0": "Software Engineer",
+    "q1": "Austin",
+    "q2": "3-5 years"
+  },
+  "brief": {
+    "role": "Software Engineer",
+    "location": "Austin",
+    "summary": "The Software Engineer market in Austin shows 31 relevant opening(s), 12 posted recently. Median salary USD 115,000. Leading skills include Python, JavaScript, AWS.",
+    "insights": [
+      {
+        "text": "31 relevant postings found, 12 posted in the last 30 days.",
+        "confidence": "Medium",
+        "posting_count": 31
+      },
+      {
+        "text": "Top hiring employer: TechCorp with 4 open posting(s).",
+        "confidence": "Medium",
+        "posting_count": 4
+      },
+      {
+        "text": "Median salary USD 115,000 (middle 50%: 95,000 - 140,000). Pay disclosed in 52% of postings.",
+        "confidence": "Medium",
+        "posting_count": 16
+      },
+      {
+        "text": "Most-requested skills: Python, JavaScript, AWS.",
+        "confidence": "Medium",
+        "posting_count": 31
+      }
+    ],
+    "recommendations": {
+      "suggested_title": "Software Engineer",
+      "salary_band": "USD 95,000 - 140,000",
+      "top_skills": ["Python", "JavaScript", "AWS", "React", "SQL"],
+      "skills_to_lead_with": ["Python", "JavaScript", "AWS"]
+    },
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "Many employers chasing the same profile; pay and ad quality matter.",
+    "run_notes": {
+      "questions_asked": [
+        "Could you clarify the specific role you want to hire for?",
+        "Could you specify the city or area within that location?",
+        "What experience level are you targeting?"
+      ],
+      "answers_given": {
+        "q0": "Software Engineer",
+        "q1": "Austin",
+        "q2": "3-5 years"
+      },
+      "postings_analysed": 31,
+      "raw_postings_fetched": 35,
+      "search_broadening_retries": 0,
+      "assumptions": [
+        "Original request 'Engineer, Texas' was ambiguous; clarified to Software Engineer in Austin, 3-5 years experience.",
+        "Salaries normalized to annual in the selected currency.",
+        "Skills counted once per posting; spelling variants merged.",
+        "Hiring outlook is a rule-based market estimate, not a proven prediction."
+      ],
+      "errors": []
+    },
+    "confidence": "Medium",
+    "generated_at": "2024-01-15T11:05:12Z"
+  },
+  "markdown": "# Talent Market Brief: Software Engineer in Austin\nGenerated: 2024-01-15 11:05 UTC\nOverall confidence: **Medium**\n\n## Summary\nThe Software Engineer market in Austin shows 31 relevant opening(s), 12 posted recently. Median salary USD 115,000. Leading skills include Python, JavaScript, AWS.\n\n## Insights\n1. 31 relevant postings found, 12 posted in the last 30 days.   Confidence: Medium (postings: 31)\n2. Top hiring employer: TechCorp with 4 open posting(s).   Confidence: Medium (postings: 4)\n3. Median salary USD 115,000 (middle 50%: 95,000 - 140,000). Pay disclosed in 52% of postings.   Confidence: Medium (postings: 16)\n4. Most-requested skills: Python, JavaScript, AWS.   Confidence: Medium (postings: 31)\n\n## Recommendations\n- Suggested job title: Software Engineer\n- Salary band: USD 95,000 - 140,000\n- Top skills: Python, JavaScript, AWS, React, SQL\n- Skills to lead the JD with: Python, JavaScript, AWS\n\n## Hiring Outlook\n- **Competitive** — Many employers chasing the same profile; pay and ad quality matter.\n\n## Run Notes\n- questions_asked: Could you clarify the specific role you want to hire for?, Could you specify the city or area within that location?, What experience level are you targeting?\n- answers_given: {\n  \"q0\": \"Software Engineer\",\n  \"q1\": \"Austin\",\n  \"q2\": \"3-5 years\"\n}\n- postings_analysed: 31\n- raw_postings_fetched: 35\n- search_broadening_retries: 0\n- assumptions: [\n  \"Original request 'Engineer, Texas' was ambiguous; clarified to Software Engineer in Austin, 3-5 years experience.\",\n  \"Salaries normalized to annual in the selected currency.\",\n  \"Skills counted once per posting; spelling variants merged.\",\n  \"Hiring outlook is a rule-based market estimate, not a proven prediction.\"\n]\n- errors: \n\n> This brief is a market estimate based on collected job postings, not a proven prediction of candidate availability or time-to-hire."
+}

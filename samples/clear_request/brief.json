@@ -1,0 +1,66 @@
+{
+  "run_id": "sample-clear-001",
+  "status": "done",
+  "created_at": "2024-01-15T10:30:00Z",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "experience": "2-4 years",
+    "work_mode": "hybrid",
+    "currency": "INR",
+    "target_count": 50
+  },
+  "questions": [],
+  "answers": {},
+  "brief": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "summary": "The Data Analyst market in Bangalore shows 42 relevant opening(s), 18 posted recently. Median salary INR 850,000. Leading skills include Python, SQL, Tableau.",
+    "insights": [
+      {
+        "text": "42 relevant postings found, 18 posted in the last 30 days.",
+        "confidence": "High",
+        "posting_count": 42
+      },
+      {
+        "text": "Top hiring employer: TechCorp India with 6 open posting(s).",
+        "confidence": "Medium",
+        "posting_count": 6
+      },
+      {
+        "text": "Median salary INR 850,000 (middle 50%: 650,000 - 1,100,000). Pay disclosed in 67% of postings.",
+        "confidence": "High",
+        "posting_count": 28
+      },
+      {
+        "text": "Most-requested skills: Python, SQL, Tableau.",
+        "confidence": "High",
+        "posting_count": 42
+      }
+    ],
+    "recommendations": {
+      "suggested_title": "Data Analyst",
+      "salary_band": "INR 650,000 - 1,100,000",
+      "top_skills": ["Python", "SQL", "Tableau", "Power BI", "Excel"],
+      "skills_to_lead_with": ["Python", "SQL", "Tableau"]
+    },
+    "hiring_outlook": "Competitive",
+    "outlook_reason": "Many employers chasing the same profile; pay and ad quality matter.",
+    "run_notes": {
+      "questions_asked": [],
+      "answers_given": {},
+      "postings_analysed": 42,
+      "raw_postings_fetched": 48,
+      "search_broadening_retries": 0,
+      "assumptions": [
+        "Salaries normalized to annual in the selected currency.",
+        "Skills counted once per posting; spelling variants merged.",
+        "Hiring outlook is a rule-based market estimate, not a proven prediction."
+      ],
+      "errors": []
+    },
+    "confidence": "High",
+    "generated_at": "2024-01-15T10:30:45Z"
+  },
+  "markdown": "# Talent Market Brief: Data Analyst in Bangalore\nGenerated: 2024-01-15 10:30 UTC\nOverall confidence: **High**\n\n## Summary\nThe Data Analyst market in Bangalore shows 42 relevant opening(s), 18 posted recently. Median salary INR 850,000. Leading skills include Python, SQL, Tableau.\n\n## Insights\n1. 42 relevant postings found, 18 posted in the last 30 days.   Confidence: High (postings: 42)\n2. Top hiring employer: TechCorp India with 6 open posting(s).   Confidence: Medium (postings: 6)\n3. Median salary INR 850,000 (middle 50%: 650,000 - 1,100,000). Pay disclosed in 67% of postings.   Confidence: High (postings: 28)\n4. Most-requested skills: Python, SQL, Tableau.   Confidence: High (postings: 42)\n\n## Recommendations\n- Suggested job title: Data Analyst\n- Salary band: INR 650,000 - 1,100,000\n- Top skills: Python, SQL, Tableau, Power BI, Excel\n- Skills to lead the JD with: Python, SQL, Tableau\n\n## Hiring Outlook\n- **Competitive** — Many employers chasing the same profile; pay and ad quality matter.\n\n## Run Notes\n- questions_asked: \n- answers_given: \n- postings_analysed: 42\n- raw_postings_fetched: 48\n- search_broadening_retries: 0\n- assumptions: [\n  \"Salaries normalized to annual in the selected currency.\",\n  \"Skills counted once per posting; spelling variants merged.\",\n  \"Hiring outlook is a rule-based market estimate, not a proven prediction.\"\n]\n- errors: \n\n> This brief is a market estimate based on collected job postings, not a proven prediction of candidate availability or time-to-hire."
+}
