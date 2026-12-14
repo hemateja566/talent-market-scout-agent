@@ -99,6 +99,7 @@ class MarketBrief(BaseModel):
     run_notes: Dict[str, Any] = Field(..., description="Questions, answers, postings analysed, assumptions")
     confidence: Literal["High", "Medium", "Low"]
     generated_at: datetime
+    market_analysis: Dict[str, Any] = Field(default_factory=dict)
 
 
 class SearchRun(BaseModel):

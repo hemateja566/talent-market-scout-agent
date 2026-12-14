@@ -120,6 +120,8 @@ def start_search(req: StartSearchRequest):
     if result.get("final_report"):
         RUNS[run_id]["brief"] = result["final_report"]
         RUNS[run_id]["markdown"] = result.get("final_report_markdown", "")
+    RUNS[run_id]["awaiting_user_input"] = awaiting
+    RUNS[run_id]["questions"] = questions
 
     return SearchResponse(
         run_id=run_id,
@@ -165,6 +167,8 @@ def resume_search(run_id: str, req: ResumeRequest):
     if result.get("final_report"):
         RUNS[run_id]["brief"] = result["final_report"]
         RUNS[run_id]["markdown"] = result.get("final_report_markdown", "")
+    RUNS[run_id]["awaiting_user_input"] = awaiting
+    RUNS[run_id]["questions"] = questions
 
     return {
         "run_id": run_id,

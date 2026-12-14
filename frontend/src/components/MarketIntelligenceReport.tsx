@@ -216,7 +216,7 @@ export default function MarketIntelligenceReport() {
             <p className="text-xs text-gray-500 uppercase mb-1">Salary band</p>
             <p className="text-gray-900 font-medium">{comp.salary_band}</p>
           </div>
-          <div className="col-span-2 p-4 rounded-lg border border-gray-200 bg-white">
+          <div className="md:col-span-2 p-4 rounded-lg border border-gray-200 bg-white">
             <p className="text-xs text-gray-500 uppercase mb-1">Skills to lead the job description with</p>
             <div className="flex flex-wrap gap-2">
               {(comp.skills_to_lead_with || []).map((s: string, i: number) => (

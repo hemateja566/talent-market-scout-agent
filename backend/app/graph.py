@@ -58,8 +58,7 @@ def _call_llm(messages: List[dict]) -> str:
     joined = " ".join(m.get("content", "") for m in messages)
     if "question" in joined.lower() or "clarif" in joined.lower():
         return (
-            "1. Could you clarify the role? For example, do you mean software, "
-            "civil or mechanical engineering?\n"
+            "1. What is the exact job title?\n"
             "2. Could you specify the city or area within that location?\n"
             "3. What experience level are you targeting?"
         )
@@ -120,8 +119,7 @@ def clarification_node(state: TalentScoutState) -> Command:
 
     messages = [
         {"role": "system", "content": "You are a recruiter's assistant. The hiring request is ambiguous. "
-         "Ask exactly 1-3 short, targeted clarification questions (one per line, numbered). "
-         "Focus on role type and specific location."},
+         "Ask exactly 3 short questions, one per line, in this order: exact job title, city, experience level."},
         {"role": "user", "content": f"Role: {role}\nLocation: {location}\n"
          f"Experience: {state.get('experience') or 'not specified'}\n"
          f"Work mode: {state.get('work_mode') or 'not specified'}"},
@@ -148,6 +146,9 @@ def clarification_node(state: TalentScoutState) -> Command:
         "clarification_questions": questions,
         "user_answers": answers,
         "awaiting_user_input": False,
+        "role": answers.get("q0") or role,
+        "location": answers.get("q1") or location,
+        "experience": answers.get("q2") or state.get("experience", ""),
     })
 
 

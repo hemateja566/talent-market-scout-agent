@@ -136,6 +136,7 @@ def generate_brief(
         run_notes=run_notes,
         confidence=overall,
         generated_at=datetime.now(timezone.utc),
+        market_analysis=analysis,
     )
     return brief
 
